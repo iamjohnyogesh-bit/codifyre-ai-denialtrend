@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "denialtrend"
+version = "1.0.0"
+description = "Show where denial dollars are going, month by month, and what changed."
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [{name = "Yogesh Ramasubbu"}]
+keywords = ["denials", "rcm", "carc", "remittance", "revenue-cycle"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Office/Business :: Financial :: Accounting",
+]
+
+[project.urls]
+Homepage = "https://github.com/iamjohnyogesh-bit/codifyre-ai-denialtrend"
+
+[tool.setuptools]
+packages = ["denialtrend"]
